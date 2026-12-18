@@ -2,6 +2,7 @@ baseURL = "https://omnifj.github.io/"
 title = "omnifj"
 locale = "zh-CN"
 defaultContentLanguage = "zh"
+hasCJKLanguage = true
 enableRobotsTXT = true
 enableGitInfo = true
 paginate = 8
