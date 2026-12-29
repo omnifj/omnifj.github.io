@@ -12,5 +12,75 @@
     "avatar": "https://asilencer.github.io/assets/img/brand-mark.svg",
     "description": "把复杂技术，写成可以慢慢读懂的札记",
     "note": "本站主题的设计灵感来源"
+  },
+  {
+    "name": "阮一峰的网络日志",
+    "url": "https://www.ruanyifeng.com/blog/index.html",
+    "avatar": "https://www.ruanyifeng.com/blog/images/person2_s.jpg",
+    "description": "《科技爱好者周刊》作者，持续输出 JavaScript、前端与互联网观察。",
+    "note": "科技与互联网 · 每周五更新"
+  },
+  {
+    "name": "我没有三颗心脏",
+    "url": "https://wmyskxz.cn/wiki/",
+    "avatar": "https://www.wmyskxz.cn/img/logo.jpg",
+    "description": "独立开发者，持续更新「代码之外周刊」与「AI 是怎么回事」科普系列。",
+    "note": "代码之外周刊 · AI 科普"
+  },
+  {
+    "name": "粥里有勺糖",
+    "url": "https://sugarat.top/",
+    "avatar": "https://cdn.upyun.sugarat.top/avatar/blog/zlyst-avatar.jpeg-wh100",
+    "description": "前端开发者、VitePress 主题作者，持续输出大前端笔记与「视野修炼周刊」。",
+    "note": "大前端 · 视野修炼周刊"
+  },
+  {
+    "name": "张鑫旭 - 鑫空间 - 鑫生活",
+    "url": "https://www.zhangxinxu.com/wordpress/",
+    "avatar": "https://image.zhangxinxu.com/image/blog/zxx_240_0818.jpg",
+    "description": "《HTML并不简单》作者，长期分享 CSS、DOM 与 Web 标准实践。",
+    "note": "前端 · CSS 与 Web 标准"
+  },
+  {
+    "name": "云风的 BLOG",
+    "url": "https://blog.codingnow.com/",
+    "avatar": "https://blog.codingnow.com/favicon.ico",
+    "description": "游戏开发者云风的长期博客，记录编程、数学与游戏开发中的思考。",
+    "note": "游戏开发 · 系统编程"
+  },
+  {
+    "name": "宝玉的分享",
+    "url": "https://baoyu.io/",
+    "avatar": "https://baoyu.io/favicon.ico",
+    "description": "聚焦大语言模型、Prompt Engineering 与软件工程，持续分享 AI 实践。",
+    "note": "AI · 大语言模型与 Prompt"
+  },
+  {
+    "name": "Tw93 的博客",
+    "url": "https://tw93.fun/",
+    "avatar": "https://gw.alicdn.com/imgextra/i4/O1CN01XYYPwL1uheeXASHIQ_!!6000000006069-2-tps-420-420.png",
+    "description": "记录做产品与写代码的经验，分享 AI、开源工具和生活思考。",
+    "note": "产品 · AI 与开源工具"
+  },
+  {
+    "name": "卡瓦邦噶！",
+    "url": "https://www.kawabangga.com/",
+    "avatar": "https://www.kawabangga.com/wp-content/uploads/2017/04/favicon.png",
+    "description": "SRE laixintao 的长期博客，写运维、编程，也写阅读、旅行与生活。",
+    "note": "SRE · 技术随笔"
+  },
+  {
+    "name": "小林coding",
+    "url": "https://xiaolincoding.com/",
+    "avatar": "https://cdn.xiaolincoding.com/icon.webp",
+    "description": "用图解讲清计算机网络、操作系统、MySQL 与 Redis，覆盖后端技术面试。",
+    "note": "计算机基础 · 图解后端"
+  },
+  {
+    "name": "科学空间",
+    "url": "https://kexue.fm/",
+    "avatar": "https://kexue.fm/usr/themes/geekg/images/avatar.png",
+    "description": "苏剑林的个人博客，从第一性原理推导数学、物理与机器学习问题。",
+    "note": "数学 · 物理 · 机器学习"
   }
 ]
