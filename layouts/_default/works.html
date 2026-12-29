@@ -11,7 +11,7 @@
 </section>
 
 <div class="works-list container-wide">
-  {{- range $index, $work := site.Data.works }}
+  {{- range $index, $work := hugo.Data.works }}
     <article class="work-card">
       <div class="work-card-head">
         <span class="work-status"><i></i> {{ $work.status | default "进行中" }}</span>

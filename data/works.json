@@ -10,5 +10,41 @@
     "role": "独立开发",
     "stack": ["Hugo", "CSS", "JavaScript", "GitHub Actions"],
     "highlights": ["自研主题样式", "全文搜索", "自动部署", "响应式设计"]
+  },
+  {
+    "name": "dsh-project-shader",
+    "tagline": "给每个项目一束专属色彩",
+    "description": "一款为 DeepSeek Harness 打造的项目着色插件：给左侧每个工作区分配专属颜色，并让会话行继承同色底纹，多个项目并排时一眼分清会话归属。纯前端、零依赖，支持 10 套预设、荧光效果与色彩友好模式。",
+    "url": "https://github.com/omnifj/dsh-project-shader",
+    "repo": "https://github.com/omnifj/dsh-project-shader",
+    "status": "持续维护",
+    "year": "2026",
+    "role": "独立开发",
+    "stack": ["JavaScript", "DeepSeek Harness", "CSS"],
+    "highlights": ["项目与会话同色", "10 套预设与实时预览", "会话状态动态标记", "纯前端 · 本地存储"]
+  },
+  {
+    "name": "super-agent",
+    "tagline": "把一整套智能体能力，装进一个命令行",
+    "description": "用 TypeScript 编写的智能体 CLI，把模型、工具、RAG 知识库、记忆、定时任务、飞书渠道、子 Agent 与插件整合到一个命令行程序。全部配置集中在 super-agent.config.json 中，一条命令即可启动。",
+    "url": "https://github.com/omnifj/super-agent",
+    "repo": "https://github.com/omnifj/super-agent",
+    "status": "持续开发",
+    "year": "2026",
+    "role": "独立开发",
+    "stack": ["TypeScript", "Node.js", "Vercel AI SDK", "SQLite", "Hono", "Croner"],
+    "highlights": ["配置驱动与自动校验", "工具系统与安全 Hook", "RAG 知识库与记忆", "定时任务 · 飞书 · 子 Agent"]
+  },
+  {
+    "name": "chess960",
+    "tagline": "960 种开局，在浏览器里完整对弈",
+    "description": "完全运行在浏览器里的 Chess960 国际象棋：覆盖全部 960 种合法起始布局与完整的王车易位规则，支持本地双人、人机对战、四档难度、FEN/PGN 与中英双语。无需服务端和账号，构建产物就是可部署的静态文件。",
+    "url": "https://github.com/omnifj/chess960",
+    "repo": "https://github.com/omnifj/chess960",
+    "status": "已完成",
+    "year": "2026",
+    "role": "独立开发",
+    "stack": ["TypeScript", "React", "Zustand", "Vite", "Vitest", "Playwright"],
+    "highlights": ["960 种开局与完整规则", "本地双人 · 四档 AI", "自研规则与 AI 引擎", "FEN / PGN · 中英双语"]
   }
 ]
