@@ -1,4 +1,8 @@
 {{ define "main" }}
+{{- $works := hugo.Data.works -}}
+{{- $pinned := where $works "pinned" true -}}
+{{- $regular := where $works "pinned" "!=" true -}}
+{{- $ordered := $pinned | append $regular -}}
 <section class="works-hero container-wide">
   <div class="works-hero-copy">
     <p class="eyebrow"><span></span> SELECTED WORKS</p>
@@ -11,10 +15,15 @@
 </section>
 
 <div class="works-list container-wide">
-  {{- range $index, $work := hugo.Data.works }}
-    <article class="work-card">
+  {{- range $index, $work := $ordered }}
+    <article class="work-card{{ if $work.pinned }} is-pinned{{ end }}">
       <div class="work-card-head">
-        <span class="work-status"><i></i> {{ $work.status | default "进行中" }}</span>
+        <span class="work-card-labels">
+          {{- if $work.pinned }}
+            <span class="work-pin"><span aria-hidden="true">↑</span> 置顶</span>
+          {{- end }}
+          <span class="work-status"><i></i> {{ $work.status | default "进行中" }}</span>
+        </span>
         <span>{{ printf "%02d" (add $index 1) }} / {{ $work.year }}</span>
       </div>
 

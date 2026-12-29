@@ -566,12 +566,46 @@
   animation: rise-in 600ms both;
 }
 
+.work-card.is-pinned {
+  box-shadow: 9px 9px 0 var(--red);
+}
+
 .work-card-head {
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 0.25rem 0.15rem 1rem;
   color: var(--ink-muted);
+  gap: 0.5rem 1rem;
+}
+
+.work-card-labels {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.7rem;
+}
+
+.work-pin {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  padding: 0.18rem 0.48rem;
+  border: 2px solid var(--ink);
+  color: var(--ink);
+  background: var(--yellow);
+  box-shadow: 2px 2px 0 var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  line-height: 1.35;
+  gap: 0.3rem;
+  white-space: nowrap;
+}
+
+.work-pin span {
+  font-size: 0.76rem;
+  line-height: 1;
 }
 
 .work-status {
@@ -823,6 +857,10 @@
   .work-card {
     padding: 0.75rem;
     box-shadow: 5px 5px 0 var(--ink);
+  }
+
+  .work-card.is-pinned {
+    box-shadow: 7px 7px 0 var(--red);
   }
 
   .work-card-head {
