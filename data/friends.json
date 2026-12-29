@@ -1,12 +1,5 @@
 [
   {
-    "name": "Hugo",
-    "url": "https://gohugo.io",
-    "avatar": "https://gohugo.io/favicon.ico",
-    "description": "世界上最快的静态网站生成器",
-    "note": "本站使用的框架，示例条目，可替换为真实好友"
-  },
-  {
     "name": "清风徐来",
     "url": "https://asilencer.github.io",
     "avatar": "https://asilencer.github.io/assets/img/brand-mark.svg",
