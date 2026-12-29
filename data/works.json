@@ -26,6 +26,32 @@
     "highlights": ["项目与会话同色", "10 套预设与实时预览", "会话状态动态标记", "纯前端 · 本地存储"]
   },
   {
+    "name": "omnifj-island",
+    "tagline": "把四时与昼夜，收进一座可漫游的中式小岛",
+    "description": "基于 Three.js、TypeScript 与 Vite 的中式古风 3D 小岛：四季与 0–24 时昼夜正交组合，2.3 秒平滑换季、0.42 秒昼夜切换，亭、桥、舟、塔皆可点击探索。低饱和的工笔水墨美学之下，是程序化建筑植被、真实水面倒影与四季粒子共构的可游之境。",
+    "url": "https://github.com/omnifj/omnifj-island",
+    "repo": "https://github.com/omnifj/omnifj-island",
+    "pinned": false,
+    "status": "已完成",
+    "year": "2026",
+    "role": "独立开发",
+    "stack": ["Three.js", "TypeScript", "Vite", "WebGL", "GLSL", "Vitest"],
+    "highlights": ["四季 × 昼夜正交组合", "2.3s 换季 · 0.42s 昼夜过渡", "平面镜水面倒影与透视粒子", "可点击的亭、桥、舟、塔"]
+  },
+  {
+    "name": "omnifj-heatmap",
+    "tagline": "把每一天，垒成一片地貌",
+    "description": "把 GitHub 贡献记录垒成可旋转的等距像素地貌：每一天是一根像素柱，支持拖拽旋转、悬停查看、键盘逐日探索与四个时间范围切换。年度读数、月度分布、一周节奏和仓库坐标随视图联动，纯静态运行；数据与仓库信息由脚本从 GitHub 公开页面与 API 同步。",
+    "url": "https://github.com/omnifj/omnifj-heatmap",
+    "repo": "https://github.com/omnifj/omnifj-heatmap",
+    "pinned": false,
+    "status": "已完成",
+    "year": "2026",
+    "role": "独立开发",
+    "stack": ["JavaScript", "Canvas 2D", "Vite", "Node.js", "GitHub API"],
+    "highlights": ["53 周等距像素地貌", "拖拽旋转 · 键盘逐日探索", "年度读数 · 月度分布 · 仓库坐标", "纯静态 · 自托管字体 · 无障碍"]
+  },
+  {
     "name": "omnifj.github.io",
     "tagline": "把复杂技术，写成可以慢慢读懂的札记",
     "description": "个人技术博客：基于 Hugo 的自研手札风格主题，GitHub Pages 托管，GitHub Actions 自动部署。",
