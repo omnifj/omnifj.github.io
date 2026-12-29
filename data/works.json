@@ -46,5 +46,17 @@
     "role": "独立开发",
     "stack": ["TypeScript", "React", "Zustand", "Vite", "Vitest", "Playwright"],
     "highlights": ["960 种开局与完整规则", "本地双人 · 四档 AI", "自研规则与 AI 引擎", "FEN / PGN · 中英双语"]
+  },
+  {
+    "name": "webpack-demo",
+    "tagline": "沿着提交历史，读懂 Webpack 工程化",
+    "description": "面向前端实习生的 Webpack 教学项目：从最小可运行配置出发，逐步加入 Loader、Plugin、Babel、ESLint、Prettier、TypeScript、React、Git 钩子与多入口构建，并保留完整的演进提交，方便对照每次变更学习。",
+    "url": "https://github.com/omnifj/webpack-demo",
+    "repo": "https://github.com/omnifj/webpack-demo",
+    "status": "持续维护",
+    "year": "2026",
+    "role": "独立开发",
+    "stack": ["Webpack", "TypeScript", "React", "Babel", "ESLint", "Prettier"],
+    "highlights": ["从最小配置到多入口构建", "Loader 与 Plugin 实战", "TypeScript + React 接入", "Git 提交校验与质量流程"]
   }
 ]
