@@ -701,8 +701,16 @@
   font-size: 0.8rem;
 }
 
-.work-cta {
+.work-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem 1.1rem;
   margin-top: 2rem;
+}
+
+.work-actions .work-cta {
+  margin-top: 0;
 }
 
 .work-card-foot {

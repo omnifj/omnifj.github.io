@@ -55,8 +55,15 @@
               <dd>{{ $work.status | default "—" }}</dd>
             </div>
           </dl>
-          {{- with $work.url }}
-            <a href="{{ . }}" target="_blank" rel="noreferrer" class="button button-primary work-cta">访问项目 <span>↗</span></a>
+          {{- if or $work.demo $work.url }}
+            <div class="work-actions">
+              {{- with $work.demo }}
+                <a href="{{ . }}" target="_blank" rel="noreferrer" class="button button-primary work-cta">在线体验 <span>↗</span></a>
+              {{- end }}
+              {{- with $work.url }}
+                <a href="{{ . }}" target="_blank" rel="noreferrer" class="button{{ if not $work.demo }} button-primary{{ end }} work-cta">访问项目 <span>↗</span></a>
+              {{- end }}
+            </div>
           {{- end }}
         </div>
       </div>
